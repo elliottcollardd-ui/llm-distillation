@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+checkpoints/
+student/
+.DS_Store
+run_log.txt

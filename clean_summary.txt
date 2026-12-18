@@ -1,0 +1,8 @@
+Teacher: qwen3.5:4b | Student: DistilBERT (67M params) | Device: mps
+Clean test set: 300 messages, none >= 80% similar to any training message
+Class counts: {'account': 130, 'refund': 60, 'order': 52, 'payment': 30, 'delivery': 28}
+Teacher accuracy: 90.7% (+/- 3.3%), INVALID answers: 0
+Student accuracy: 92.7% (+/- 2.9%)
+Median time per message: teacher 5191 ms, student 8.3 ms
+Student is 625x faster per message
+Student accuracy by class: {'account': np.float64(1.0), 'delivery': np.float64(0.75), 'order': np.float64(0.788), 'payment': np.float64(1.0), 'refund': np.float64(0.933)}
